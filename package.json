@@ -1,0 +1,10 @@
+{
+  "name": "crypto-ticker",
+  "version": "1.0.0",
+  "description": "Live crypto prices on an Amazfit watch",
+  "main": "app.js",
+  "scripts": { "test": "echo \"Error: no test specified\" && exit 1" },
+  "author": "Jan",
+  "license": "ISC",
+  "devDependencies": { "@zeppos/device-types": "^3.0.0" }
+}
